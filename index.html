@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sewa GOR Ajri</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+<h1>GOR Ajri Badminton</h1>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#lapangan">Lapangan</a></li>
+<li><a href="#booking">Booking</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+
+</header>
+
+<!-- Hero -->
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-logo">
+<img src="logo.png" alt="Logo Badminton Center">
+</div>
+
+<h2>Booking Lapangan Badminton</h2>
+
+<p>
+Sistem pemesanan lapangan badminton yang cepat dan mudah.
+Pilih lapangan terbaik dan tentukan jadwal bermainmu sekarang.
+</p>
+
+<div class="hero-buttons">
+<a href="#lapangan" class="btn">Lihat Lapangan</a>
+<a href="#booking" class="btn-outline">Booking Sekarang</a>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Daftar Lapangan -->
+<section class="container" id="lapangan">
+
+<h2>Daftar Lapangan</h2>
+
+<div class="lapangan-grid">
+
+<div class="card">
+<img src="lapangan1.webp">
+
+<div class="card-body">
+<h3>Lapangan A</h3>
+
+<p>
+Harga: Rp35.000 / jam (19:00-23:00) <br>
+Rp25.000 / jam (08:00-16:00)
+</p>
+
+<a href="#booking" class="btn">Booking</a>
+
+</div>
+</div>
+
+
+<div class="card">
+<img src="lapangan1.webp">
+
+<div class="card-body">
+<h3>Lapangan B</h3>
+
+<p>
+Harga: Rp35.000 / jam (19:00-23:00) <br>
+Rp25.000 / jam (08:00-16:00)
+</p>
+
+<a href="#booking" class="btn">Booking</a>
+
+</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- Form Booking -->
+<section class="container" id="booking">
+
+<h2>Form Booking</h2>
+
+<form class="form-booking" onsubmit="kirimBooking(); return false;">
+
+<label>Nama</label>
+<input type="text" id="nama" required>
+
+<label>Pilih Lapangan</label>
+<select id="lapangan">
+<option>Lapangan A</option>
+<option>Lapangan B</option>
+</select>
+
+<label>Tanggal</label>
+<input type="date" id="tanggal">
+
+<label>Jam</label>
+<input type="time" id="jam">
+
+<button type="submit" class="btn">
+Booking Sekarang
+</button>
+
+</form>
+
+</section>
+
+
+<!-- Kontak -->
+<section class="container" id="kontak">
+
+<h2>Kontak</h2>
+
+<p>📍 Alamat: Rorotan, Jakarta Utara</p>
+<p>📞 Telepon: 087727514719</p>
+<p>📧 Email: fakhrussilmiajri@gmail.com</p>
+
+</section>
+
+
+<!-- Footer -->
+<footer>
+
+<p>© 2026 Sewa Lapangan Badminton</p>
+
+</footer>
+
+
+<script>
+
+function kirimBooking(){
+
+let nama = document.getElementById("nama").value;
+let lapangan = document.getElementById("lapangan").value;
+let tanggal = document.getElementById("tanggal").value;
+let jam = document.getElementById("jam").value;
+
+let pesan =
+"Halo Admin, saya ingin booking lapangan:%0A%0A" +
+"Nama: " + nama + "%0A" +
+"Lapangan: " + lapangan + "%0A" +
+"Tanggal: " + tanggal + "%0A" +
+"Jam: " + jam;
+
+let nomorAdmin = "6285973242793";
+
+window.open("https://wa.me/" + nomorAdmin + "?text=" + pesan);
+
+}
+
+</script>
+
+</body>
+</html>
